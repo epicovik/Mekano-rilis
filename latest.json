@@ -14,13 +14,13 @@
     "pc": ""
   },
   "pc": {
-    "version": "1.0.62",
+    "version": "1.0.63",
     "url": "https://github.com/epicovik/Mekano-rilis/releases/download/pc-terbaru/Mekano-Setup.exe",
-    "size": 120954075,
-    "sha256": "75fdde0efb155e5bad0b5c3bba7a4f8b25c2afaf2f58911712ddb2da1fa24cc5",
-    "at": "2026-11-21",
+    "size": 120957163,
+    "sha256": "c94bee344d8dfd6e0a2a71106f069d21e6d44530753bdc71a2e8cea9d5a06a8c",
+    "at": "2026-11-24",
     "notes": [
-      "Servis: kolom pencarian dikosongkan otomatis saat pindah dari menu Servis; daftar kosong menyebut kata pencarian aktif dan ada tombol Hapus pencarian."
+      "Baru: Kas Harian (modal per hari). Aktifkan di Setelan > Kas harian. Buka kas dengan modal hari ini, catat belanja dari laci, lalu tutup kas: uang di laci dihitung otomatis dari modal, belanja, dan pemasukan tunai (SPK dan penjualan langsung). QRIS dan transfer tidak ikut. Selisih tercatat otomatis, dan sisa uang bisa tetap di laci, disetor ke bank, atau diambil pribadi. Laba Rugi dan Neraca tidak berubah."
     ]
   }
 }
