@@ -1,12 +1,12 @@
 {
   "android": {
-    "version": "1.0.174",
-    "url": "https://github.com/epicovik/Mekano-rilis/releases/download/v1.0.174/Mekano.apk",
-    "size": 4405210,
-    "sha256": "d0453b04f02f3ca76d1f9a6da827cb9a91863568a4bcd37b81189017ca7ba071",
-    "at": "2026-11-21",
+    "version": "1.0.175",
+    "url": "https://github.com/epicovik/Mekano-rilis/releases/download/v1.0.175/Mekano.apk",
+    "size": 4409258,
+    "sha256": "a94d689d66db2dfde136dadcfaca4d269d91909beab0c64484d9c3e02023639b",
+    "at": "2026-11-24",
     "notes": [
-      "Servis: kolom pencarian dikosongkan otomatis saat pindah dari menu Servis; daftar kosong menyebut kata pencarian aktif dan ada tombol Hapus pencarian."
+      "Baru: Kas Harian (modal per hari). Aktifkan di Setelan > Kas harian. Buka kas dengan modal hari ini, catat belanja dari laci, lalu tutup kas: uang di laci dihitung otomatis dari modal, belanja, dan pemasukan tunai (SPK dan penjualan langsung). QRIS dan transfer tidak ikut. Selisih tercatat otomatis, dan sisa uang bisa tetap di laci, disetor ke bank, atau diambil pribadi. Laba Rugi dan Neraca tidak berubah."
     ]
   },
   "min": {
