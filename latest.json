@@ -14,13 +14,13 @@
     "pc": ""
   },
   "pc": {
-    "version": "1.0.63",
+    "version": "1.0.64",
     "url": "https://github.com/epicovik/Mekano-rilis/releases/download/pc-terbaru/Mekano-Setup.exe",
-    "size": 120957163,
-    "sha256": "c94bee344d8dfd6e0a2a71106f069d21e6d44530753bdc71a2e8cea9d5a06a8c",
-    "at": "2026-11-24",
+    "size": 120959136,
+    "sha256": "9739d81b5d0c1179cea11d55e0f85055b49d50b70d5162904fa3989716f53a18",
+    "at": "2026-12-12",
     "notes": [
-      "Baru: Kas Harian (modal per hari). Aktifkan di Setelan > Kas harian. Buka kas dengan modal hari ini, catat belanja dari laci, lalu tutup kas: uang di laci dihitung otomatis dari modal, belanja, dan pemasukan tunai (SPK dan penjualan langsung). QRIS dan transfer tidak ikut. Selisih tercatat otomatis, dan sisa uang bisa tetap di laci, disetor ke bank, atau diambil pribadi. Laba Rugi dan Neraca tidak berubah."
+      "Baru: ketuk transaksi di Keuangan > Kas & Bank untuk melihat rinciannya. Pembayaran invoice menampilkan atas nama, kendaraan, mekanik, isi invoice (jasa dan sparepart), pembayaran, dan riwayat pengerjaan. Barang masuk menampilkan supplier dan daftar barang. Ada tombol Buka SPK dan Lihat invoice, serta jurnal akuntansinya."
     ]
   }
 }
