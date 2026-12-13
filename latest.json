@@ -14,13 +14,13 @@
     "pc": ""
   },
   "pc": {
-    "version": "1.0.64",
+    "version": "1.0.65",
     "url": "https://github.com/epicovik/Mekano-rilis/releases/download/pc-terbaru/Mekano-Setup.exe",
-    "size": 120959136,
-    "sha256": "9739d81b5d0c1179cea11d55e0f85055b49d50b70d5162904fa3989716f53a18",
-    "at": "2026-12-12",
+    "size": 120961263,
+    "sha256": "1d1b714db0cbfe831cf42e0548582426875698f359398f7765ac30348d3619fe",
+    "at": "2026-12-13",
     "notes": [
-      "Baru: ketuk transaksi di Keuangan > Kas & Bank untuk melihat rinciannya. Pembayaran invoice menampilkan atas nama, kendaraan, mekanik, isi invoice (jasa dan sparepart), pembayaran, dan riwayat pengerjaan. Barang masuk menampilkan supplier dan daftar barang. Ada tombol Buka SPK dan Lihat invoice, serta jurnal akuntansinya."
+      "Baru: persentase jasa mekanik. Di menu Mekanik ada saklar \"Persentase jasa mekanik\" untuk bengkel yang membayar mekanik dengan bagi hasil jasa. Atur persen umum, atau persen khusus per mekanik lewat Ubah. Saat invoice terbit, bagian mekanik tercatat otomatis di Keuangan sebagai beban Komisi Jasa Mekanik dan utang komisi. Daftar \"Komisi belum dibayar\" muncul di menu Mekanik dengan tombol Bayar. Jasa per mekanik kini juga menampilkan komisinya."
     ]
   }
 }
