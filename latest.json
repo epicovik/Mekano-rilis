@@ -1,12 +1,12 @@
 {
   "android": {
-    "version": "1.0.178",
-    "url": "https://github.com/epicovik/Mekano-rilis/releases/download/v1.0.178/Mekano.apk",
-    "size": 4415390,
-    "sha256": "3cf80374fa609f84f6fa42562b2fd2fca64840ce1c2564dfdbd349d6dcd471fe",
+    "version": "1.0.179",
+    "url": "https://github.com/epicovik/Mekano-rilis/releases/download/v1.0.179/Mekano.apk",
+    "size": 4419658,
+    "sha256": "773d140e94fc2a8817b8476ea782d52dd1ddd7307baea853cdf6d859a617f53d",
     "at": "2026-12-13",
     "notes": [
-      "Baru: persentase jasa mekanik. Di menu Mekanik ada saklar \"Persentase jasa mekanik\" untuk bengkel yang membayar mekanik dengan bagi hasil jasa. Atur persen umum, atau persen khusus per mekanik lewat Ubah. Saat invoice terbit, bagian mekanik tercatat otomatis di Keuangan sebagai beban Komisi Jasa Mekanik dan utang komisi. Daftar \"Komisi belum dibayar\" muncul di menu Mekanik dengan tombol Bayar. Jasa per mekanik kini juga menampilkan komisinya."
+      "Baru: laporan kinerja mekanik bisa disimpan dan dibagikan. Di menu Laporan ada tab \"Kinerja Mekanik\" (jasa dan komisi per mekanik per periode) dengan Salin teks, Unduh CSV, dan Gambar / PDF. Di menu Mekanik, tombol \"Simpan / bagikan laporan\" membuat gambar atau PDF rekap periode, dan saat nama mekanik diketuk ada tombol Slip berisi rincian SPK, jasa, komisi, dan komisi yang belum dibayar, siap dikirim ke WhatsApp mekanik."
     ]
   },
   "min": {
