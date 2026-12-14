@@ -1,12 +1,12 @@
 {
   "android": {
-    "version": "1.0.179",
-    "url": "https://github.com/epicovik/Mekano-rilis/releases/download/v1.0.179/Mekano.apk",
-    "size": 4419658,
-    "sha256": "773d140e94fc2a8817b8476ea782d52dd1ddd7307baea853cdf6d859a617f53d",
-    "at": "2026-12-13",
+    "version": "1.0.180",
+    "url": "https://github.com/epicovik/Mekano-rilis/releases/download/v1.0.180/Mekano.apk",
+    "size": 4419862,
+    "sha256": "df34e7906879f8c47ca72632ca6d626e85a38e452c4377b842d41d32bd8fa09d",
+    "at": "2026-12-14",
     "notes": [
-      "Baru: laporan kinerja mekanik bisa disimpan dan dibagikan. Di menu Laporan ada tab \"Kinerja Mekanik\" (jasa dan komisi per mekanik per periode) dengan Salin teks, Unduh CSV, dan Gambar / PDF. Di menu Mekanik, tombol \"Simpan / bagikan laporan\" membuat gambar atau PDF rekap periode, dan saat nama mekanik diketuk ada tombol Slip berisi rincian SPK, jasa, komisi, dan komisi yang belum dibayar, siap dikirim ke WhatsApp mekanik."
+      "Perbaikan: gambar invoice, kartu progres, kartu pembayaran, dan laporan (rapor, suspensi, baterai, kinerja mekanik) kini tampil jauh lebih cepat di HP yang lambat. Sebelumnya gambar baru muncul setelah file PNG dan JPG selesai dibuat, kini gambar tampil lebih dulu. Tombol Bagikan ke WhatsApp mengirim JPG yang lebih ringan; unduhan PNG dan JPG tetap tersedia."
     ]
   },
   "min": {
