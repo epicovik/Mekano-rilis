@@ -14,13 +14,13 @@
     "pc": ""
   },
   "pc": {
-    "version": "1.0.67",
+    "version": "1.0.68",
     "url": "https://github.com/epicovik/Mekano-rilis/releases/download/pc-terbaru/Mekano-Setup.exe",
-    "size": 120964672,
-    "sha256": "a069aa6cc860f1cd1541edb576d40727397485f146a163f35549850af1f36245",
-    "at": "2026-12-14",
+    "size": 120967948,
+    "sha256": "ebbf17bee9a2489e5fdb33eb2ca3a42025e300e2c0eda3f8e4f576cb6decc0f4",
+    "at": "2026-12-19",
     "notes": [
-      "Perbaikan: gambar invoice, kartu progres, kartu pembayaran, dan laporan (rapor, suspensi, baterai, kinerja mekanik) kini tampil jauh lebih cepat di HP yang lambat. Sebelumnya gambar baru muncul setelah file PNG dan JPG selesai dibuat, kini gambar tampil lebih dulu. Tombol Bagikan ke WhatsApp mengirim JPG yang lebih ringan; unduhan PNG dan JPG tetap tersedia."
+      "Baru: Pembayaran online lewat Midtrans (khusus Mekano Pro). Di Setelan > Pembayaran online, bengkel menghubungkan akun Midtrans miliknya sendiri, lalu di invoice ada tombol Link bayar (QRIS, transfer bank, e-wallet) yang bisa dikirim ke pelanggan lewat WhatsApp. Saat pelanggan membayar, pembayaran dan jurnalnya tercatat otomatis di invoice."
     ]
   }
 }
