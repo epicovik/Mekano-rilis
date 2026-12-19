@@ -14,13 +14,13 @@
     "pc": ""
   },
   "pc": {
-    "version": "1.0.68",
+    "version": "1.0.69",
     "url": "https://github.com/epicovik/Mekano-rilis/releases/download/pc-terbaru/Mekano-Setup.exe",
-    "size": 120967948,
-    "sha256": "ebbf17bee9a2489e5fdb33eb2ca3a42025e300e2c0eda3f8e4f576cb6decc0f4",
+    "size": 120969304,
+    "sha256": "919d4e5a7b9fdba0ae811ad593045528c81d3ff68b9a18147cc4fb01f12fb896",
     "at": "2026-12-19",
     "notes": [
-      "Baru: Pembayaran online lewat Midtrans (khusus Mekano Pro). Di Setelan > Pembayaran online, bengkel menghubungkan akun Midtrans miliknya sendiri, lalu di invoice ada tombol Link bayar (QRIS, transfer bank, e-wallet) yang bisa dikirim ke pelanggan lewat WhatsApp. Saat pelanggan membayar, pembayaran dan jurnalnya tercatat otomatis di invoice."
+      "Baru: tab Pembayaran di Keuangan (khusus pemilik) untuk melihat semua pembayaran invoice dan mengoreksi tanggal, jumlah, atau akunnya. Jurnal kas ikut diperbarui, dan pembayaran yang jurnalnya hilang diberi tanda supaya bisa diperbaiki."
     ]
   }
 }
