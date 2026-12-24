@@ -1,12 +1,12 @@
 {
   "android": {
-    "version": "1.0.190",
-    "url": "https://github.com/epicovik/Mekano-rilis/releases/download/v1.0.190/Mekano.apk",
-    "size": 4460855,
-    "sha256": "00eb666eb7a70019224f683ab2e178048e05294ee40a4b38325837f0e4ae069b",
+    "version": "1.0.191",
+    "url": "https://github.com/epicovik/Mekano-rilis/releases/download/v1.0.191/Mekano.apk",
+    "size": 4465847,
+    "sha256": "6fdb48d80ff30ab5f41fc29de6b10957d183e76eede2c44fa9ad53ebd344bb30",
     "at": "2026-12-24",
     "notes": [
-      "Baru: Foto faktur supplier kini membaca kolom Diskon (persen) pada tiap baris. Harga beli per satuan dihitung setelah diskon dan dicocokkan dengan kolom Jumlah di faktur; diskon bisa dikoreksi di layar hasil bacaan."
+      "Baru: Sinkron langsung HP dan PC (Pengaturan > Data & cadangan). Nyalakan di kedua perangkat: perubahan SPK, stok, kas, dan lainnya muncul di perangkat satunya dalam hitungan detik. Stok dihitung dari selisih sehingga penjualan di dua perangkat tidak saling menimpa; perubahan saat offline antre dan terkirim otomatis. Mati secara bawaan."
     ]
   },
   "min": {
