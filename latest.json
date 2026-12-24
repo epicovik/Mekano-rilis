@@ -14,13 +14,13 @@
     "pc": ""
   },
   "pc": {
-    "version": "1.0.75",
+    "version": "1.0.76",
     "url": "https://github.com/epicovik/Mekano-rilis/releases/download/pc-terbaru/Mekano-Setup.exe",
-    "size": 120971652,
-    "sha256": "74f42c32657c59f02b199aa7d443bc463ab644c598b930c17d21eef7aa3a1917",
+    "size": 120975469,
+    "sha256": "4e1828a084f250ffd38dfe0df54e3d062b09da3057f8637a1144d1fa0523fd80",
     "at": "2026-12-24",
     "notes": [
-      "Baru: Foto faktur supplier kini membaca kolom Diskon (persen) pada tiap baris. Harga beli per satuan dihitung setelah diskon dan dicocokkan dengan kolom Jumlah di faktur; diskon bisa dikoreksi di layar hasil bacaan."
+      "Baru: Sinkron langsung HP dan PC (Pengaturan > Data & cadangan). Nyalakan di kedua perangkat: perubahan SPK, stok, kas, dan lainnya muncul di perangkat satunya dalam hitungan detik. Stok dihitung dari selisih sehingga penjualan di dua perangkat tidak saling menimpa; perubahan saat offline antre dan terkirim otomatis. Mati secara bawaan."
     ]
   }
 }
