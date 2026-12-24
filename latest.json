@@ -14,13 +14,13 @@
     "pc": ""
   },
   "pc": {
-    "version": "1.0.76",
+    "version": "1.0.77",
     "url": "https://github.com/epicovik/Mekano-rilis/releases/download/pc-terbaru/Mekano-Setup.exe",
-    "size": 120975469,
-    "sha256": "4e1828a084f250ffd38dfe0df54e3d062b09da3057f8637a1144d1fa0523fd80",
+    "size": 120975519,
+    "sha256": "93615b53c17483209762ff6545cf1275eaf9728015144efcc22f233db606fe18",
     "at": "2026-12-24",
     "notes": [
-      "Baru: Sinkron langsung HP dan PC (Pengaturan > Data & cadangan). Nyalakan di kedua perangkat: perubahan SPK, stok, kas, dan lainnya muncul di perangkat satunya dalam hitungan detik. Stok dihitung dari selisih sehingga penjualan di dua perangkat tidak saling menimpa; perubahan saat offline antre dan terkirim otomatis. Mati secara bawaan."
+      "Perbaikan: Barang Masuk dari foto faktur kini memakai tanggal hari ini (tanggal Anda menginput), bukan tanggal yang tertulis di faktur. Tanggal tetap bisa diubah manual sebelum disimpan."
     ]
   }
 }
