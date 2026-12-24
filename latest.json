@@ -14,13 +14,13 @@
     "pc": ""
   },
   "pc": {
-    "version": "1.0.74",
+    "version": "1.0.75",
     "url": "https://github.com/epicovik/Mekano-rilis/releases/download/pc-terbaru/Mekano-Setup.exe",
-    "size": 120971322,
-    "sha256": "51ec5d1abfa1e386f0860b4530b314506c4a945790dc21b80234bc90b0f765ac",
+    "size": 120971652,
+    "sha256": "74f42c32657c59f02b199aa7d443bc463ab644c598b930c17d21eef7aa3a1917",
     "at": "2026-12-24",
     "notes": [
-      "Baru: invoice yang sudah lunas kini memuat ajakan memberi ulasan Google Maps saat dikirim lewat WhatsApp. Kata-katanya bisa diubah sendiri, tersedia 5 template (Santai, Singkat, Formal, Hangat, Ajakan). Atur di Setelan > Profil bengkel."
+      "Baru: Foto faktur supplier kini membaca kolom Diskon (persen) pada tiap baris. Harga beli per satuan dihitung setelah diskon dan dicocokkan dengan kolom Jumlah di faktur; diskon bisa dikoreksi di layar hasil bacaan."
     ]
   }
 }
