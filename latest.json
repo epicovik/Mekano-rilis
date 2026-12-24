@@ -14,13 +14,13 @@
     "pc": ""
   },
   "pc": {
-    "version": "1.0.77",
+    "version": "1.0.78",
     "url": "https://github.com/epicovik/Mekano-rilis/releases/download/pc-terbaru/Mekano-Setup.exe",
-    "size": 120975519,
-    "sha256": "93615b53c17483209762ff6545cf1275eaf9728015144efcc22f233db606fe18",
+    "size": 120976021,
+    "sha256": "598835efa12cc909b959aa007ecb6cd6a7e2dd41141e73b7ac5b5c36ffb5301b",
     "at": "2026-12-24",
     "notes": [
-      "Perbaikan: Barang Masuk dari foto faktur kini memakai tanggal hari ini (tanggal Anda menginput), bukan tanggal yang tertulis di faktur. Tanggal tetap bisa diubah manual sebelum disimpan."
+      "Baru: Di Kartu stok barang, baris Barang masuk punya tombol Ubah tanggal. Tanggal nota, jurnal pembelian, dan kartu stok semua barang di nota itu ikut pindah (nomor nota tetap). Berguna bila barang masuk salah tanggal."
     ]
   }
 }
