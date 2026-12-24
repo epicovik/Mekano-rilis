@@ -1,9 +1,9 @@
 {
   "android": {
-    "version": "1.0.188",
-    "url": "https://github.com/epicovik/Mekano-rilis/releases/download/v1.0.188/Mekano.apk",
-    "size": 4460363,
-    "sha256": "76e687b74f0c6a52f2acf616f2765f5561df9b3bbd609cb36656b68c173204a5",
+    "version": "1.0.189",
+    "url": "https://github.com/epicovik/Mekano-rilis/releases/download/v1.0.189/Mekano.apk",
+    "size": 4460359,
+    "sha256": "2b859ea155f78e37432d5e90875c882055da852855eb4cb8fd2724f85b082a73",
     "at": "2026-12-24",
     "notes": [
       "Baru: invoice yang sudah lunas kini memuat ajakan memberi ulasan Google Maps saat dikirim lewat WhatsApp. Kata-katanya bisa diubah sendiri, tersedia 5 template (Santai, Singkat, Formal, Hangat, Ajakan). Atur di Setelan > Profil bengkel."
