@@ -1,12 +1,12 @@
 {
   "android": {
-    "version": "1.0.192",
-    "url": "https://github.com/epicovik/Mekano-rilis/releases/download/v1.0.192/Mekano.apk",
-    "size": 4465823,
-    "sha256": "81a59b8f40c0e8b0bb72f1d367f78104c0062ad89b92cfcf5eb48bcee002bbe9",
+    "version": "1.0.193",
+    "url": "https://github.com/epicovik/Mekano-rilis/releases/download/v1.0.193/Mekano.apk",
+    "size": 4466347,
+    "sha256": "e653006c496fda9168e0197048681b141f44215e1ee63eb4e32e612ef592070c",
     "at": "2026-12-24",
     "notes": [
-      "Perbaikan: Barang Masuk dari foto faktur kini memakai tanggal hari ini (tanggal Anda menginput), bukan tanggal yang tertulis di faktur. Tanggal tetap bisa diubah manual sebelum disimpan."
+      "Baru: Di Kartu stok barang, baris Barang masuk punya tombol Ubah tanggal. Tanggal nota, jurnal pembelian, dan kartu stok semua barang di nota itu ikut pindah (nomor nota tetap). Berguna bila barang masuk salah tanggal."
     ]
   },
   "min": {
