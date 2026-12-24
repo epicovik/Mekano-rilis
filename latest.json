@@ -14,13 +14,13 @@
     "pc": ""
   },
   "pc": {
-    "version": "1.0.73",
+    "version": "1.0.74",
     "url": "https://github.com/epicovik/Mekano-rilis/releases/download/pc-terbaru/Mekano-Setup.exe",
-    "size": 120970297,
-    "sha256": "a030eeeb7cf47ca971be36e5c000244fd92ff77866c52361763d280158d5e95f",
+    "size": 120971322,
+    "sha256": "51ec5d1abfa1e386f0860b4530b314506c4a945790dc21b80234bc90b0f765ac",
     "at": "2026-12-24",
     "notes": [
-      "Baru: tab Pembayaran di Keuangan (khusus pemilik) untuk melihat semua pembayaran invoice dan mengoreksi tanggal, jumlah, atau akunnya. Jurnal kas ikut diperbarui, dan pembayaran yang jurnalnya hilang diberi tanda supaya bisa diperbaiki."
+      "Baru: invoice yang sudah lunas kini memuat ajakan memberi ulasan Google Maps saat dikirim lewat WhatsApp. Kata-katanya bisa diubah sendiri, tersedia 5 template (Santai, Singkat, Formal, Hangat, Ajakan). Atur di Setelan > Profil bengkel."
     ]
   }
 }
