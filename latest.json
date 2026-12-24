@@ -1,12 +1,12 @@
 {
   "android": {
-    "version": "1.0.183",
-    "url": "https://github.com/epicovik/Mekano-rilis/releases/download/v1.0.183/Mekano.apk",
-    "size": 4426430,
-    "sha256": "eda4cfe87e12fcfc358dae0ec069a006a6dcbf502843617514fb7cfab0c60133",
-    "at": "2026-12-19",
+    "version": "1.0.185",
+    "url": "https://github.com/epicovik/Mekano-rilis/releases/download/v1.0.185/Mekano.apk",
+    "size": 4442986,
+    "sha256": "c4cc18d6b9462ddc28f75ada0dc632f92863be5b3401d33b1533efa9aab48f2f",
+    "at": "2026-12-24",
     "notes": [
-      "Baru: tab Pembayaran di Keuangan (khusus pemilik) untuk melihat semua pembayaran invoice dan mengoreksi tanggal, jumlah, atau akunnya. Jurnal kas ikut diperbarui, dan pembayaran yang jurnalnya hilang diberi tanda supaya bisa diperbaiki."
+      "Baru: widget layar utama (Ringkasan hari ini dan Tombol cepat). Tahan layar utama HP, pilih Widget, lalu cari Mekano. Warnanya mengikuti tema yang dipilih, dan nominal omzet bisa disembunyikan di Setelan > Widget layar utama."
     ]
   },
   "min": {
