@@ -14,11 +14,11 @@
     "pc": ""
   },
   "pc": {
-    "version": "1.0.69",
+    "version": "1.0.71",
     "url": "https://github.com/epicovik/Mekano-rilis/releases/download/pc-terbaru/Mekano-Setup.exe",
-    "size": 120969304,
-    "sha256": "919d4e5a7b9fdba0ae811ad593045528c81d3ff68b9a18147cc4fb01f12fb896",
-    "at": "2026-12-19",
+    "size": 120969956,
+    "sha256": "dec601cfec656a2262fb49be24c5d3d3ef2d0c74a597f59560644a556f155ac3",
+    "at": "2026-12-24",
     "notes": [
       "Baru: tab Pembayaran di Keuangan (khusus pemilik) untuk melihat semua pembayaran invoice dan mengoreksi tanggal, jumlah, atau akunnya. Jurnal kas ikut diperbarui, dan pembayaran yang jurnalnya hilang diberi tanda supaya bisa diperbaiki."
     ]
