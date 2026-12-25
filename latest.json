@@ -14,13 +14,13 @@
     "pc": ""
   },
   "pc": {
-    "version": "1.0.78",
+    "version": "1.0.79",
     "url": "https://github.com/epicovik/Mekano-rilis/releases/download/pc-terbaru/Mekano-Setup.exe",
-    "size": 120976021,
-    "sha256": "598835efa12cc909b959aa007ecb6cd6a7e2dd41141e73b7ac5b5c36ffb5301b",
-    "at": "2026-12-24",
+    "size": 120976231,
+    "sha256": "6232437a9186285f8b8c07d5751ed8fe79e7cf08f67ac188134b03b281582412",
+    "at": "2026-12-25",
     "notes": [
-      "Baru: Di Kartu stok barang, baris Barang masuk punya tombol Ubah tanggal. Tanggal nota, jurnal pembelian, dan kartu stok semua barang di nota itu ikut pindah (nomor nota tetap). Berguna bila barang masuk salah tanggal."
+      "Baru: Di aplikasi PC, tombol Bagikan ke WhatsApp menyalin gambar invoice ke clipboard dan membuka chat WhatsApp pelanggan. Tinggal tekan Ctrl+V lalu Enter, tanpa menyimpan file dulu. Bila clipboard tidak bisa dipakai, gambar diunduh seperti sebelumnya. Aplikasi HP tidak berubah."
     ]
   }
 }
