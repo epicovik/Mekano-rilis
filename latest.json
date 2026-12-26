@@ -1,10 +1,10 @@
 {
   "android": {
-    "version": "1.0.194",
-    "url": "https://github.com/epicovik/Mekano-rilis/releases/download/v1.0.194/Mekano.apk",
+    "version": "1.0.195",
+    "url": "https://github.com/epicovik/Mekano-rilis/releases/download/v1.0.195/Mekano.apk",
     "size": 4466731,
-    "sha256": "56f83be9ba641ba082751dbc9c1040770cb9e2b78aac0121b26f8a94cce1a9c5",
-    "at": "2026-12-25",
+    "sha256": "4da930eca904be55eb8fd9c722ce4ee39a62203fdef1368714cb793addce58ef",
+    "at": "2026-12-26",
     "notes": [
       "Baru: Di aplikasi PC, tombol Bagikan ke WhatsApp menyalin gambar invoice ke clipboard dan membuka chat WhatsApp pelanggan. Tinggal tekan Ctrl+V lalu Enter, tanpa menyimpan file dulu. Bila clipboard tidak bisa dipakai, gambar diunduh seperti sebelumnya. Aplikasi HP tidak berubah."
     ]
